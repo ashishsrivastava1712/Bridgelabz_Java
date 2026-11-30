@@ -20,6 +20,14 @@ Java assignments and practice problems completed as part of the BridgeLabz train
 
 | Day & Date | Topic / Focus Area | What I Have Done | What I Will Do |
 |---|---|---|---|
+| Day 52 - 20 Nov 2026 | Web Fundamentals & JS | Practiced core JavaScript syntax, DOM manipulation events, and modern CSS styling. | Prepare for upcoming technical review and practice coding assessments. |
+| Day 51 - 19 Nov 2026 | HTML5 & CSS3 Styling | Designed responsive layouts using CSS Flexbox, Grid systems, and semantic HTML elements. | Dive deeper into JavaScript data structures, functions, and event loops. |
+| Day 50 - 18 Nov 2026 | Frontend Foundations | Explored HTML forms, input validations, CSS styling rules, and layout design. | Continue building responsive UI layouts and integrate interactive scripts. |
+| Day 49 - 17 Nov 2026 | Frontend Basics | Began learning web technologies focusing on HTML document structure and stylesheet rules. | Practice designing component mockups using modern CSS techniques. |
+| Day 48 - 16 Nov 2026 | Project Work & UI Intro | Finished pending backend service tasks and started transitioning into client-side web development. | Complete assigned backend milestones and begin HTML/CSS practice. |
+| Day 47 - 14 Nov 2026 | Project Architecture | Worked on end-to-end service layers, domain models, and business logic for assigned projects. | Wrap up remaining module implementations and prepare for UI integration. |
+| Day 46 - 13 Nov 2026 | Advanced Spring Boot Review | Cleared technical review on Advanced Spring Boot concepts and continued project development. | Finalize assigned backend project deliverables. |
+| Day 45 - 12 Nov 2026 | Spring AOP & Spring Data JPA | Implemented Aspect-Oriented Programming (cross-cutting concerns) and Spring Data JPA repositories. | Complete remaining Spring Boot exercises and project integrations. |
 | Day 44 - 11 Nov 2026 | Spring DTO and Security | Implemented DTO pattern, custom exception handlers, logging aspects, and security filter chains. | Explore Spring Security roles and complete pending assignments. |
 | Day 43 - 08 Nov 2026 | Comprehensive Revision | Revised core Spring architecture, Spring Boot starters, MySQL relational schema, and JDBC drivers. | Practice advanced Spring Boot endpoints and integration tests. |
 | Day 42 - 06 Nov 2026 | Spring Boot with JDBC | Integrated JDBC templates inside Spring Boot and handled connection pooling with HikariCP. | Work on service layer decoupling and repository interfaces. |
