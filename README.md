@@ -20,9 +20,17 @@ Java assignments and practice problems completed as part of the BridgeLabz train
 
 | Day & Date | Topic / Focus Area | What I Have Done | What I Will Do |
 |---|---|---|---|
-| Day 36 - 1 Nov 2026 | JDBC and SQL | Started working on JDBC and SQL basics. | Complete the pending tasks on JDBC. |
-| Day 35 - 31 Oct 2026 | Technical Review | Gave the technical review on Multithreading and Design Patterns. | Will start DBMS. |
-| Day 34 - 30 Oct 2026 | SQL Basics | Started setting up SQL and learning basic query commands. | Practice more SQL queries and start JDBC. |
+| Day 44 - 11 Nov 2026 | Spring DTO and Security | Implemented DTO pattern, custom exception handlers, logging aspects, and security filter chains. | Explore Spring Security roles and complete pending assignments. |
+| Day 43 - 08 Nov 2026 | Comprehensive Revision | Revised core Spring architecture, Spring Boot starters, MySQL relational schema, and JDBC drivers. | Practice advanced Spring Boot endpoints and integration tests. |
+| Day 42 - 06 Nov 2026 | Spring Boot with JDBC | Integrated JDBC templates inside Spring Boot and handled connection pooling with HikariCP. | Work on service layer decoupling and repository interfaces. |
+| Day 41 - 05 Nov 2026 | Spring Boot Architecture | Revised Spring Boot auto-configuration, application properties, and persistence layers. | Continue practicing REST API development and data validation. |
+| Day 40 - 04 Nov 2026 | Spring Boot Foundations | Explored Spring Boot project structure, embedded servers, and starter dependencies. | Build basic controller routes and integrate database connectivity. |
+| Day 39 - 03 Nov 2026 | Spring IoC and DI | Mastered Inversion of Control, Bean life cycles, Dependency Injection, and built basic CRUD operations. | Transition into Spring Boot RESTful services and endpoint mapping. |
+| Day 38 - 02 Nov 2026 | Spring Framework Intro | Began exploring Spring core concepts, application context, and configuration annotations. | Implement IoC container examples and configure beans. |
+| Day 37 - 01 Nov 2026 | JDBC Connection & SQL | Practiced JDBC PreparedStatement, ResultSet processing, and executing complex SQL queries. | Start learning the Spring Framework ecosystem and modules. |
+| Day 36 - 31 Oct 2026 | JDBC and SQL | Started working on JDBC and SQL basics. | Complete the pending tasks on JDBC. |
+| Day 35 - 30 Oct 2026 | Technical Review | Gave the technical review on Multithreading and Design Patterns. | Will start DBMS. |
+| Day 34 - 29 Oct 2026 | SQL Basics | Started setting up SQL and learning basic query commands. | Practice more SQL queries and start JDBC. |
 | Day 33 - 28 Oct 2026 | Multithreading | Continued learning about multithreading concepts. | Complete multithreading and client-server architecture. |
 | Day 32 - 27 Oct 2026 | Design Patterns | Studied design patterns and a few principles. | Complete remaining design patterns and start multithreading. |
 | Day 31 - 26 Oct 2026 | File IO and Annotations | Learned about IO streams and annotations. | Complete the remaining problems on File IO and Annotations. |
@@ -39,13 +47,13 @@ Java assignments and practice problems completed as part of the BridgeLabz train
 | Day 20 - 12 Oct 2026 | Linked Lists, Stacks, Queues | Completed questions on linked lists, stacks and queues. | Complete questions on hashmap and sorting practice problems. |
 | Day 19 - 11 Oct 2026 | Linked Lists and Hashmaps | Continued learning linked list and solved related problems. Learned basics of stack, queue and hashmaps. | Complete remaining linked list problems. Solve problems on stacks and hashmaps. |
 | Day 18 - 10 Oct 2026 | Data Structures | Started learning data structures and solved a few linked list problems. | Complete remaining linked list practice problems. |
-| Day 17 - 9 Oct 2026 | OOPs Revision | Revised OOPs concepts. Practiced association, aggregation and composition problems. | Complete remaining OOPs practice problems. |
-| Day 16 - 7 Oct 2026 | OOPs Concepts | Practiced problems on this, static, final keywords and instanceof operator. | Work on object modelling and relations problems. |
-| Day 15 - 6 Oct 2026 | Inheritance and OOPs | Started learning inheritance and worked on related problems. | Complete problems on object modelling and relations. |
-| Day 14 - 5 Oct 2026 | Review | Gave the review on OOPs concepts. | Work on problems based on this, final, instanceof operations. |
-| Day 13 - 4 Oct 2026 | Java Class and Objects | Revised java class and objects. Completed problems on java constructors and access modifiers. | Work on problems based on this, final, instanceof operations. |
-| Day 12 - 3 Oct 2026 | Java Class and Objects | Completed java class and object level 1 problems. Practiced string concepts. | Work on level 2 problems of java class and object. |
-| Day 11 - 2 Oct 2026 | Java Strings Extra | Completed the extra problems on Java Strings. Practiced different string methods. | Start learning Week 2 concepts and revise for review. |
+| Day 17 - 09 Oct 2026 | OOPs Revision | Revised OOPs concepts. Practiced association, aggregation and composition problems. | Complete remaining OOPs practice problems. |
+| Day 16 - 07 Oct 2026 | OOPs Concepts | Practiced problems on this, static, final keywords and instanceof operator. | Work on object modelling and relations problems. |
+| Day 15 - 06 Oct 2026 | Inheritance and OOPs | Started learning inheritance and worked on related problems. | Complete problems on object modelling and relations. |
+| Day 14 - 05 Oct 2026 | Review | Gave the review on OOPs concepts. | Work on problems based on this, final, instanceof operations. |
+| Day 13 - 04 Oct 2026 | Java Class and Objects | Revised java class and objects. Completed problems on java constructors and access modifiers. | Work on problems based on this, final, instanceof operations. |
+| Day 12 - 03 Oct 2026 | Java Class and Objects | Completed java class and object level 1 problems. Practiced string concepts. | Work on level 2 problems of java class and object. |
+| Day 11 - 02 Oct 2026 | Java Strings Extra | Completed the extra problems on Java Strings. Practiced different string methods. | Start learning Week 2 concepts and revise for review. |
 | Day 10 - 30 Sep 2026 | Java Strings Level 3 | Learned string concepts and solved level 3 problems. | Prepare for the review by revising concepts taught so far. |
 | Day 09 - 29 Sep 2026 | Java Strings Level 1 and 2 | Learned string concepts and solved level 1 and 2 problems. | Solve level 3 problems on java strings. |
 | Day 08 - 28 Sep 2026 | Java Methods Level 3 | Solved the problems of level 3 in java methods. | Learn concepts and solve problems on strings. |
