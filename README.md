@@ -8,11 +8,11 @@ Java assignments and practice problems completed as part of the BridgeLabz train
 
 - **main**: README and daily task updates
 - **develop**: empty Java project skeleton
-- **feature/coreProgramming**: Java Programming Elements, Arrays, Methods, Strings
-- **feature/objectOrientedProgramming**: OOPs concepts and problems
-- **feature/DataStructure**: Linked List, Sorting, Searching, Stacks, HashMap
-- **feature/Collections**: Collections, Generics, Streams, Lambda, Regex, Exception Handling
-- **feature/IODesignPatternsMultiThreads**: File IO, Annotations, Design Patterns, Multithreading
+- **feature/core-programming**: java-array, java-control-flow, java-methods, java-programming-elements, java-strings, java-built-in-functions
+- **feature/object-oriented-programming**: java-constructors, java-classes-and-objects, java-inheritance, java-keywords, encapsulation-polymorphism-abstraction-interfaces, object-modelling-and-relations
+- **feature/data-structures**: java-searching, java-sorting, java-stack-queue-hashmap, java-complexity, java-linked-list
+- **feature/collections-and-streams**: collections, exception-handling, java-generics, functional-interfaces, lambda-expressions, regular-expressions, streams, optional, date-and-time
+- **feature/io-design-patterns-multithreading**: annotations, design-patterns, multithreading
 
 ---
 
@@ -20,6 +20,16 @@ Java assignments and practice problems completed as part of the BridgeLabz train
 
 | Day & Date | Topic / Focus Area | What I Have Done | What I Will Do |
 |---|---|---|---|
+| Day 62 - 02 Dec 2026 | Python Functions & Methods | Studied Python function definitions, parameter passing, and built-in methods. Completed practice sets for Topics 4 and 5. | Continue practicing modular Python scripts and object-oriented Python concepts. |
+| Day 61 - 01 Dec 2026 | Python Collections Practice | Solved coding exercises on Python Lists, Tuples, and Dictionaries covering Topics 2 and 3. | Move on to Python functions, scopes, and lambda utilities. |
+| Day 60 - 30 Nov 2026 | Python Data Structures | Explored Python sequence and mapping types including Lists, Tuples, and Dictionaries with hands-on drills. | Solve medium and advanced problem sets on Python collections. |
+| Day 59 - 28 Nov 2026 | Fundoo Frontend & Python Intro | Wrapped up the Fundoo Notes frontend application and started exploring Python fundamentals and syntax. | Practice core Python data types, lists, tuples, and dictionaries. |
+| Day 58 - 27 Nov 2026 | React Revision & Fundoo UI | Revised React state hooks and router flows while integrating components in the Fundoo Frontend project. | Complete remaining frontend features and begin Python module. |
+| Day 57 - 26 Nov 2026 | React Tables & Grids | Learned how to render structured datasets using React Table, React Grid, and jQuery Grid patterns. | Revise React architecture and apply layout updates to Fundoo Frontend. |
+| Day 56 - 25 Nov 2026 | Conditional Rendering & HOC | Implemented conditional rendering, Bootstrap responsive styling, and Higher Order Components in React. | Explore data grid and table rendering libraries for React. |
+| Day 55 - 24 Nov 2026 | React State & Lifecycle | Practiced building reusable functional components using Props, State, Hooks, and Virtual DOM updates. | Learn conditional rendering patterns, Bootstrap integration, and HOCs. |
+| Day 54 - 23 Nov 2026 | React Fundamentals | Started learning React architecture including Components, JSX, Props, State, Hooks, and Virtual DOM. | Build interactive component exercises to solidify hooks and state flow. |
+| Day 53 - 21 Nov 2026 | JavaScript Deep Dive | Continued learning HTML, CSS, and JavaScript focusing on functions, DOM events, and asynchronous execution. | Start learning React fundamentals and component-based UI development. |
 | Day 52 - 20 Nov 2026 | Web Fundamentals & JS | Practiced core JavaScript syntax, DOM manipulation events, and modern CSS styling. | Prepare for upcoming technical review and practice coding assessments. |
 | Day 51 - 19 Nov 2026 | HTML5 & CSS3 Styling | Designed responsive layouts using CSS Flexbox, Grid systems, and semantic HTML elements. | Dive deeper into JavaScript data structures, functions, and event loops. |
 | Day 50 - 18 Nov 2026 | Frontend Foundations | Explored HTML forms, input validations, CSS styling rules, and layout design. | Continue building responsive UI layouts and integrate interactive scripts. |
