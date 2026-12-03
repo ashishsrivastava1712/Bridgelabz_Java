@@ -1,0 +1,34 @@
+/*
+ * Program     : Factorial Using For
+ * Description : Problem 15 - GCR Control Flow Level 1
+ *               Write a Program to find the factorial of an integer entered by the user.
+ *               Hint =>
+ *               For example, the factorial of 4 is 1 * 2 * 3 * 4 which is 24.
+ * Author      : Ashish Srivastava
+ * Date        : 25/09/2026
+ */
+import java.util.Scanner;
+
+// Defines FactorialUsingFor class logic and operations
+class FactorialUsingFor {
+    // Entry point of the program
+    public static void main(String args[]) {
+        // Initialize scanner to read user input from console
+        Scanner scanner = new Scanner(System.in);
+        System.out.print("Enter a positive integer: ");
+        int number = scanner.nextInt();
+        // Validate condition and branch execution accordingly
+        if (number > 0) {
+            long factorial = 1;
+            // Iterate through elements to execute core computation
+            for (int counter = 1; counter <= number; counter++) {
+                factorial = factorial * counter;
+            }
+            System.out.println("The factorial of " + number + " is " + factorial);
+        } else {
+            System.out.println("The number " + number + " is not a positive integer");
+        }
+        // Release input/resource stream
+        scanner.close();
+    }
+}

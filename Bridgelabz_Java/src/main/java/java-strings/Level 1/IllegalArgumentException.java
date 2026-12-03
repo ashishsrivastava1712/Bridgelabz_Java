@@ -1,0 +1,41 @@
+/*
+ * Program     : Illegal Argument Exception
+ * Description : Problem 6 - Java String Level 1
+ *               Write a program to demonstrate IllegalArgumentException
+ *               Hint =>
+ *               Define a variable of type String and take user input to assign a value
+ * Author      : Ashish Srivastava
+ * Date        : 29/09/2026
+ */
+import java.util.Scanner;
+
+class IllegalArgumentExceptionDemo {
+    public static void generateException(String text) {
+        int startIndex = text.length(); //taking the length of the string as start index 
+        int endIndex = 0; //setting end index to 0
+        System.out.println(text.substring(startIndex, endIndex)); //printing the substring from the given text
+    }
+    public static void handleException(String text) {
+        int startIndex = text.length(); //taking the length of the string as start index 
+        int endIndex = 0; //setting end index to 0
+        try {
+            System.out.println(text.substring(startIndex, endIndex)); //printing the substring from the given text
+        } catch (IllegalArgumentException exception) {
+            System.out.println("IllegalArgumentException handled: " + exception.getMessage()); //Catching the IllegalArgumentException
+        } catch (RuntimeException exception) {
+            System.out.println("RuntimeException handled: " + exception.getMessage()); //Catching the RuntimeException
+        }
+    }
+    public static void main(String args[]) {
+        Scanner scanner = new Scanner(System.in);
+        System.out.print("Enter text: ");
+        String text = scanner.next();
+        try {
+            generateException(text);
+        } catch (IllegalArgumentException exception) {
+            System.out.println("Exception generated: " + exception.getMessage());
+        }
+        handleException(text);
+        scanner.close();
+    }
+}
