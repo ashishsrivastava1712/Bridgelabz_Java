@@ -1,0 +1,55 @@
+/*
+ * Program     : Library Management System
+ * Description : Sample Program 2: Library Management System
+ *               Create a Book class to manage library books with the following features:
+ *               Static:
+ *               A static variable libraryName shared across all books.
+ * Author      : Ashish Srivastava
+ * Date        : 04/10/2026
+ */
+import java.util.Scanner;
+
+class Book {
+    static String libraryName = "Central Library";
+    static int totalBooks = 0;
+    String title;
+    String author;
+    final String isbn;
+    double price;
+    Book(String title, String author, String isbn, double price) { //Parameterized Constructor
+        this.title = title; //Using 'this' keyword to resolve ambiguity
+        this.author = author;
+        this.isbn = isbn;
+        this.price = price;
+        totalBooks++;
+    }
+    static void displayLibraryName() {
+        System.out.println("Library Name: " + libraryName); //Displaying the library name
+    }
+    void displayDetails() {
+        System.out.println("Title: " + title); //Displaying the title
+        System.out.println("Author: " + author); //Displaying the author
+        System.out.println("ISBN: " + isbn); //Displaying the ISBN
+        System.out.println("Price: " + price); //Displaying the price
+    }
+    public static void main(String args[]) {
+        Scanner scanner = new Scanner(System.in);
+        System.out.println("Enter Book Details: ");
+        System.out.print("Enter Title: ");
+        String title = scanner.nextLine();
+        System.out.print("Enter Author: ");
+        String author = scanner.nextLine();
+        System.out.print("Enter ISBN: ");
+        String isbn = scanner.nextLine();
+        System.out.print("Enter Price: ");
+        double price = scanner.nextDouble();
+        Book book1 = new Book(title, author, isbn, price);
+        if (book1 instanceof Book) {
+            book1.displayDetails();
+        }
+        System.out.println();
+        Book.displayLibraryName();
+        System.out.println("Total Books: " + totalBooks);
+        scanner.close();
+    }
+}
